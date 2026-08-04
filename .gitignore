@@ -1,0 +1,13 @@
+# LiveTalking 是 clone 下来的上游仓库(自己有 .git), 体积大(权重几GB+venv),
+# 不在这个仓库里跟踪。复现步骤见 docs/进度.md, 我们对它做的几处小补丁也记在那里。
+LiveTalking/
+
+# 录制的对比视频, 体积大, 本地看就行不用进仓库
+comparisons/*.mp4
+
+# Python
+__pycache__/
+*.pyc
+
+# 各种临时日志
+*.log
